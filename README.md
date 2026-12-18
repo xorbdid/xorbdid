@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1328,100:265B86&amp;height=220&amp;section=header&amp;text=TaeGyu%20Yang&amp;fontSize=46&amp;fontColor=FFFFFF&amp;desc=Backend%20%C2%B7%20AI%20%C2%B7%20Cloud&amp;descSize=20&amp;descAlignY=65" width="100%" alt="TaeGyu Yang — Backend · AI · Cloud"/>
+[![GitHub](https://img.shields.io/badge/GitHub-xorbdid-181717?style=flat-square&logo=github)](https://github.com/xorbdid) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/_0_0_gyu/)
 
-[![GitHub](https://img.shields.io/badge/GitHub-xorbdid-181717?style=flat-square&logo=github)](https://github.com/xorbdid)
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:0B1328,100:265B86&amp;height=220&amp;section=header&amp;text=TaeGyu%20Yang&amp;fontSize=46&amp;fontColor=FFFFFF&amp;desc=Backend%20%C2%B7%20AI%20%C2%B7%20Cloud&amp;descSize=20&amp;descAlignY=65" width="100%" alt="TaeGyu Yang — Backend · AI · Cloud"/>
 
 </div>
 
@@ -43,12 +43,3 @@
 - **우수상** · 두유톤 해커톤 — 배달렌즈
 - **최우수상** · 삼육대학교 × 서울과학기술대학교 아이디어톤 (과육톤)
 - 개발자 멘토링
-
-## 📊 GitHub Activity
-
-<div align="center">
-
-<a href="https://github.com/xorbdid?tab=overview"><img src="https://github-readme-stats.vercel.app/api?username=xorbdid&amp;show_icons=true&amp;theme=github_dark&amp;hide_border=true" alt="GitHub activity statistics" width="49%"/></a>
-<a href="https://github.com/xorbdid?tab=repositories"><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xorbdid&amp;layout=compact&amp;theme=github_dark&amp;hide_border=true" alt="GitHub language statistics" width="39%"/></a>
-
-</div>
