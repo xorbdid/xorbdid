@@ -23,6 +23,12 @@
 
 **Learning Roadmap** — Java · Spring Boot · SQL · Docker · Cloud · AI
 
+## 🌐 Activities & Education
+
+- **삼육대학교 (Sahmyook University)** | 학사 재학
+- **동서울대학교 (Dong Seoul University)** | 졸업
+- **Google Developer Groups on Campus Sahmyook Univ.** | Team Member (26.03 ~)
+
 ## 🚀 Featured Projects
 
 | Project | What I did |
@@ -30,12 +36,13 @@
 | **Yeongpung Galbi** · 영풍갈비 | 직원 출퇴근 기록 서비스 개발 및 운영 배포. Firebase 인증, 승인·수정 요청, 역할 기반 권한, 엑셀 내보내기 구현. |
 | **배달렌즈** · 팀 프로젝트 | 해커톤에서 백엔드 API 연동을 주로 담당하고 프론트엔드 수정에 기여. |
 | **CampusFlow** · 팀 프로젝트 | 대학 내 빈 강의실 탐색 서비스 프로젝트. |
+| **두유팟** · 캡스톤디자인 | 2026년도 캡스톤디자인 팀 프로젝트 개발 완료. |
 
 ## 🏆 Awards & Activities
 
 - **우수상** · 두유톤 해커톤 — 배달렌즈
 - **최우수상** · 삼육대학교 × 서울과학기술대학교 아이디어톤 (과육톤)
-- 캡스톤디자인 및 개발자 멘토링
+- 개발자 멘토링
 
 ## 📊 GitHub Activity
 
